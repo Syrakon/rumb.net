@@ -1,0 +1,1 @@
+function e(e,t,n){let r=e[t];return typeof r==`string`&&r.length>0?r:n===void 0?t.split(`.`).pop()??t:n}function t(e){let t=e.trim();return t&&(/^(https?:|mailto:|tel:)/i.test(t)||t.startsWith(`/`)||t.startsWith(`#`))?t:``}function n(e,t){return e.includes(`{minutes}`)?e.replaceAll(`{minutes}`,String(t)):null}export{t as n,e as r,n as t};

@@ -1,0 +1,1 @@
+var e=[`en`,`es`,`ca`],t={en:`English`,es:`Español`,ca:`Català`},n={en:`en_US`,es:`es_ES`,ca:`ca_ES`};function r(t){return e.includes(t)}export{r as i,t as n,n as r,e as t};
