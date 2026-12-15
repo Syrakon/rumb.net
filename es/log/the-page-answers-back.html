@@ -9,7 +9,7 @@
 		<link href="../../_app/immutable/assets/2.xND3-apG.css" rel="stylesheet">
 		<link href="../../_app/immutable/assets/8.CsJrb1k5.css" rel="stylesheet">
 	</head>
-	<body data-sveltekit-reload>
+	<body data-sveltekit-preload-data="hover">
 		<div style="display: contents"><!--[--><!--[0--><!--[--><!--[0--><!--[--><a class="skip svelte-7q87q4" href="#main">Saltar al contenido</a> <header class="svelte-7q87q4"><div class="container head svelte-7q87q4"><a href="/es" class="brand svelte-7q87q4" aria-label="rumb"><img src="/logo-rumb.png" alt="" width="22" height="22" class="svelte-7q87q4"/> <span class="svelte-7q87q4">rumb</span></a> <nav class="primary svelte-7q87q4" aria-label="Principal"><!--[--><a href="/es/log" class="svelte-7q87q4 active">bitácora</a><a href="/es/screenshots" class="svelte-7q87q4">capturas</a><!--]--> <!--[-1--><!--]--></nav> <div class="lang desktop-only svelte-7q87q4"><button class="lang-trigger svelte-7q87q4" aria-expanded="false" aria-label="idioma"><span class="code">es</span> <span class="caret svelte-7q87q4" data-open="false">▾</span></button> <!--[-1--><!--]--></div> <button class="menu-toggle mobile-only svelte-7q87q4" aria-label="menú" aria-expanded="false"><span class="bars svelte-7q87q4" data-open="false"><span class="svelte-7q87q4"></span><span class="svelte-7q87q4"></span><span class="svelte-7q87q4"></span></span></button></div></header> <!--[-1--><!--]--> <main id="main" class="svelte-7q87q4"><!--[--><!----> <section class="band"><div class="container"><a class="back mono svelte-15z2j7q" href="/es/log">← bitácora</a> <p class="entry-meta mono muted svelte-15z2j7q">2026-06-28<!--[0--><span aria-hidden="true">·</span>7 min de lectura<!--]--></p> <h1 class="entry-title svelte-15z2j7q">La página contesta</h1> <div class="doc svelte-15z2j7q"><!--[0--><nav class="toc svelte-qd3mtf" aria-label="On this page"><ol class="svelte-qd3mtf"><!--[--><li><a href="#de-quin-es-la-pulsacin" class="svelte-qd3mtf">De quién es la pulsación</a></li><li><a href="#de-pulsacin-de-gpui-a-pulsacin-de-servo" class="svelte-qd3mtf">De pulsación de GPUI a pulsación de Servo</a></li><li><a href="#dnde-est-el-puntero-de-verdad" class="svelte-qd3mtf">Dónde está el puntero de verdad</a></li><li><a href="#cursores-y-las-formas-que-gpui-no-tiene" class="svelte-qd3mtf">Cursores, y las formas que GPUI no tiene</a></li><li><a href="#qu-sigue-sin-conectar" class="svelte-qd3mtf">Qué sigue sin conectar</a></li><!--]--></ol></nav><!--]--><!----> <div class="doc-main svelte-15z2j7q"><div class="prose svelte-15z2j7q"><!----><h2 id="de-quin-es-la-pulsacin">De quién es la pulsación</h2><p>La regla en la que rumb se ha asentado es que el destino del teclado por defecto es la página, y la barra de direcciones es la excepción.</p><p>Eso invierte lo que hacía el shell antes. La barra de URL era lo único que había pedido alguna pulsación, así que las recibía todas, y un campo de texto en una página era decoración. Ahora <code>url_focused</code> es un único booleano, false al arrancar. Pasa a true con Cmd/Ctrl+L o con un clic sobre la barra, y vuelve a false con Enter, que navega, o con Escape, que abandona la edición. En cualquier otro caso, las teclas van a Servo.</p><p>Conseguir que se disparara siquiera el comportamiento viejo exigió un arreglo que vale la pena recordar, porque el síntoma mentía. El bug se reportó como «backspace no borra la URL». La realidad era que ninguna pulsación hacía absolutamente nada: GPUI entrega los eventos de teclado solo a un elemento que esté en la cadena de foco, y eso exige a la vez <code>track_focus(&amp;FocusHandle)</code> sobre un elemento enfocable y que la ventana haya enfocado de verdad ese handle. El callback <code>on_key_down</code> no se invocaba nunca. Ahora el shell mantiene un focus handle, lo rastrea en la raíz y vuelve a enfocar en cada render si el foco se ha desviado — la ventana pierde el foco, un elemento hijo se lo lleva, lo que sea.</p><figure class="diagram-inline"><svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" role="img"
 	aria-label="A keystroke is offered to three owners in order: the shell's own shortcuts, then the URL bar if it holds focus, and only then the page. Each of the first two consumes the key outright, so a shortcut the shell claims never reaches Servo.">
 	<defs>
@@ -155,15 +155,15 @@
 			
 			<script>
 				{
-					__sveltekit_2pkyjd = {
+					__sveltekit_lkuook = {
 						base: new URL("../..", location).pathname.slice(0, -1)
 					};
 
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../_app/immutable/entry/start.CqfezML5.js"),
-						import("../../_app/immutable/entry/app.BJxVyGoi.js")
+						import("../../_app/immutable/entry/start.DeQcm8Kc.js"),
+						import("../../_app/immutable/entry/app.QN9-M4uk.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 2, 8],

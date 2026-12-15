@@ -9,7 +9,7 @@
 		<link href="../../_app/immutable/assets/2.xND3-apG.css" rel="stylesheet">
 		<link href="../../_app/immutable/assets/8.CsJrb1k5.css" rel="stylesheet">
 	</head>
-	<body data-sveltekit-reload>
+	<body data-sveltekit-preload-data="hover">
 		<div style="display: contents"><!--[--><!--[0--><!--[--><!--[0--><!--[--><a class="skip svelte-7q87q4" href="#main">Skip to content</a> <header class="svelte-7q87q4"><div class="container head svelte-7q87q4"><a href="/en" class="brand svelte-7q87q4" aria-label="rumb"><img src="/logo-rumb.png" alt="" width="22" height="22" class="svelte-7q87q4"/> <span class="svelte-7q87q4">rumb</span></a> <nav class="primary svelte-7q87q4" aria-label="Primary"><!--[--><a href="/en/log" class="svelte-7q87q4 active">logbook</a><a href="/en/screenshots" class="svelte-7q87q4">screenshots</a><!--]--> <!--[-1--><!--]--></nav> <div class="lang desktop-only svelte-7q87q4"><button class="lang-trigger svelte-7q87q4" aria-expanded="false" aria-label="language"><span class="code">en</span> <span class="caret svelte-7q87q4" data-open="false">▾</span></button> <!--[-1--><!--]--></div> <button class="menu-toggle mobile-only svelte-7q87q4" aria-label="menu" aria-expanded="false"><span class="bars svelte-7q87q4" data-open="false"><span class="svelte-7q87q4"></span><span class="svelte-7q87q4"></span><span class="svelte-7q87q4"></span></span></button></div></header> <!--[-1--><!--]--> <main id="main" class="svelte-7q87q4"><!--[--><!----> <section class="band"><div class="container"><a class="back mono svelte-15z2j7q" href="/en/log">← logbook</a> <p class="entry-meta mono muted svelte-15z2j7q">2026-06-28<!--[0--><span aria-hidden="true">·</span>6 min read<!--]--></p> <h1 class="entry-title svelte-15z2j7q">The page answers back</h1> <div class="doc svelte-15z2j7q"><!--[0--><nav class="toc svelte-qd3mtf" aria-label="On this page"><ol class="svelte-qd3mtf"><!--[--><li><a href="#who-owns-the-keystroke" class="svelte-qd3mtf">Who owns the keystroke</a></li><li><a href="#turning-a-gpui-keystroke-into-a-servo-one" class="svelte-qd3mtf">Turning a GPUI keystroke into a Servo one</a></li><li><a href="#where-the-pointer-really-is" class="svelte-qd3mtf">Where the pointer really is</a></li><li><a href="#cursors-and-the-shapes-gpui-does-not-have" class="svelte-qd3mtf">Cursors, and the shapes GPUI does not have</a></li><li><a href="#what-is-still-not-wired" class="svelte-qd3mtf">What is still not wired</a></li><!--]--></ol></nav><!--]--><!----> <div class="doc-main svelte-15z2j7q"><div class="prose svelte-15z2j7q"><!----><h2 id="who-owns-the-keystroke">Who owns the keystroke</h2><p>The rule rumb settled on is that the page is the default keyboard target and the address bar is the exception.</p><p>That inverts what the shell did before. The URL bar had been the only thing that ever asked for a keystroke, so it received all of them, and a text field on a page was decoration. Now <code>url_focused</code> is a single boolean, false at startup. It goes true on Cmd/Ctrl+L or a click on the bar, and false again on Enter, which navigates, or Escape, which abandons the edit. Everywhere else, keys go to Servo.</p><p>Getting even the old behaviour to fire took a fix worth remembering, because the symptom lied. The bug was reported as “backspace doesn't delete the URL”. The reality was that no keystroke did anything at all: GPUI delivers keyboard events only to an element in the focus chain, and that requires both <code>track_focus(&amp;FocusHandle)</code> on a focusable element and the window having actually focused that handle. The <code>on_key_down</code> callback was never invoked. The shell now holds a focus handle, tracks it on the root, and re-focuses on every render if focus has drifted — window blur, a child element taking it, anything.</p><figure class="diagram-inline"><svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" role="img"
 	aria-label="A keystroke is offered to three owners in order: the shell's own shortcuts, then the URL bar if it holds focus, and only then the page. Each of the first two consumes the key outright, so a shortcut the shell claims never reaches Servo.">
 	<defs>
@@ -155,15 +155,15 @@
 			
 			<script>
 				{
-					__sveltekit_2pkyjd = {
+					__sveltekit_lkuook = {
 						base: new URL("../..", location).pathname.slice(0, -1)
 					};
 
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../_app/immutable/entry/start.CqfezML5.js"),
-						import("../../_app/immutable/entry/app.BJxVyGoi.js")
+						import("../../_app/immutable/entry/start.DeQcm8Kc.js"),
+						import("../../_app/immutable/entry/app.QN9-M4uk.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 2, 8],
