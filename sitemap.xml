@@ -26,6 +26,18 @@
 		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/log" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/log" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/log" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/log" />
 	</url>
 	<url>
+		<loc>https://rumb.net/en/log/a-process-per-site</loc><lastmod>2026-12-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/log/a-process-per-site" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/log/a-process-per-site" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/log/a-process-per-site" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/log/a-process-per-site" />
+	</url>
+	<url>
+		<loc>https://rumb.net/es/log/a-process-per-site</loc><lastmod>2026-12-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/log/a-process-per-site" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/log/a-process-per-site" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/log/a-process-per-site" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/log/a-process-per-site" />
+	</url>
+	<url>
+		<loc>https://rumb.net/ca/log/a-process-per-site</loc><lastmod>2026-12-15</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/log/a-process-per-site" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/log/a-process-per-site" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/log/a-process-per-site" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/log/a-process-per-site" />
+	</url>
+	<url>
 		<loc>https://rumb.net/en/log/a-blocker-and-what-kept-youtube-still</loc><lastmod>2026-10-21</lastmod>
 		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/log/a-blocker-and-what-kept-youtube-still" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/log/a-blocker-and-what-kept-youtube-still" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/log/a-blocker-and-what-kept-youtube-still" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/log/a-blocker-and-what-kept-youtube-still" />
 	</url>
