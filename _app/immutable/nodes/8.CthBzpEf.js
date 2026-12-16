@@ -1217,4 +1217,56 @@ import{B as e,C as t,F as n,H as r,J as i,P as a,S as o,U as s,V as c,W as l,Z a
 	<line x1="40" y1="246" x2="680" y2="246" stroke="currentColor" stroke-opacity="0.15" />
 	<text x="40" y="270" font-size="12" fill="currentColor">A message is judged by the process that sent it, not by what it says about itself.</text>
 </svg>
+`,"support-key":`<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" role="img"
+	aria-label="A support request from rumb: rumb sends what you wrote, the page address and its version to the server, which answers once with a reference and a key. rumb keeps both in support.json in your profile; the server keeps the reference and only a hash of the key. Later, rumb shows the key to read the thread, answer in it or archive it.">
+	<defs>
+		<marker id="sk-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7"
+			orient="auto-start-reverse">
+			<path d="M 0 0 L 10 5 L 0 10 z" fill="currentColor" />
+		</marker>
+		<marker id="sk-arrow-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7"
+			orient="auto-start-reverse">
+			<path d="M 0 0 L 10 5 L 0 10 z" fill="#d98f5e" />
+		</marker>
+	</defs>
+
+	<text x="40" y="34" font-size="11" font-family="monospace" fill="currentColor" fill-opacity="0.5"
+		letter-spacing="1.2">RUMB, ON YOUR COMPUTER</text>
+	<text x="500" y="34" font-size="11" font-family="monospace" fill="currentColor" fill-opacity="0.5"
+		letter-spacing="1.2">SUPPORT SERVER</text>
+
+	<!-- rumb's side -->
+	<rect x="40" y="52" width="180" height="56" rx="2" fill="none" stroke="currentColor" />
+	<text x="130" y="76" font-size="12" text-anchor="middle" fill="currentColor">the support box</text>
+	<text x="130" y="94" font-size="11" text-anchor="middle" font-family="monospace" fill="currentColor"
+		fill-opacity="0.6">☰ → Support</text>
+	<rect x="40" y="140" width="180" height="80" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" />
+	<text x="130" y="162" font-size="12" text-anchor="middle" font-family="monospace" fill="currentColor">support.json</text>
+	<text x="56" y="186" font-size="11" font-family="monospace" fill="currentColor" fill-opacity="0.7">ref  TKT-7QK2MD</text>
+	<text x="56" y="204" font-size="11" font-family="monospace" fill="#d98f5e">key  k3Xw…f9Qa</text>
+
+	<!-- the server's side -->
+	<rect x="500" y="52" width="180" height="168" rx="2" fill="none" stroke="currentColor" />
+	<text x="590" y="76" font-size="12" text-anchor="middle" fill="currentColor">ticket</text>
+	<text x="516" y="102" font-size="11" font-family="monospace" fill="currentColor" fill-opacity="0.7">ref  TKT-7QK2MD</text>
+	<text x="516" y="120" font-size="11" font-family="monospace" fill="currentColor" fill-opacity="0.7">hash(key)</text>
+	<text x="516" y="146" font-size="11" font-family="monospace" fill="currentColor" fill-opacity="0.5">no email,</text>
+	<text x="516" y="162" font-size="11" font-family="monospace" fill="currentColor" fill-opacity="0.5">no account</text>
+	<text x="516" y="196" font-size="11" font-family="monospace" fill="currentColor" fill-opacity="0.7">thread</text>
+
+	<!-- opening: once -->
+	<path d="M 220 70 L 496 70" fill="none" stroke="currentColor" marker-end="url(#sk-arrow)" />
+	<text x="236" y="62" font-size="11" font-family="monospace" fill="currentColor" fill-opacity="0.7">what you wrote, page, version</text>
+	<path d="M 496 96 L 224 150" fill="none" stroke="#d98f5e" marker-end="url(#sk-arrow-warn)" />
+	<text x="300" y="152" font-size="11" font-family="monospace" fill="#d98f5e">ref + key, once</text>
+
+	<!-- every time after -->
+	<path d="M 220 192 L 496 192" fill="none" stroke="currentColor" marker-end="url(#sk-arrow)" />
+	<text x="236" y="184" font-size="11" font-family="monospace" fill="currentColor" fill-opacity="0.7">key: read, answer, archive</text>
+	<path d="M 496 210 L 224 210" fill="none" stroke="currentColor" marker-end="url(#sk-arrow)" />
+	<text x="236" y="228" font-size="11" font-family="monospace" fill="currentColor" fill-opacity="0.7">the thread, with our answer</text>
+
+	<line x1="40" y1="246" x2="680" y2="246" stroke="currentColor" stroke-opacity="0.15" />
+	<text x="40" y="270" font-size="12" fill="currentColor">The key leaves the server once. From then on, only its hash stays there.</text>
+</svg>
 `};function D(e){return E[e]??null}var O=t(`<li><a> </a></li>`),k=t(`<nav class="toc svelte-qd3mtf"><ol class="svelte-qd3mtf"></ol></nav>`);function A(t,c){i(c,!0);let l=s(``);n(()=>{if(typeof window>`u`||typeof IntersectionObserver>`u`||c.toc.length===0)return;let e=c.toc.map(e=>document.getElementById(e.id)).filter(e=>e!==null);if(e.length===0)return;let t=new IntersectionObserver(e=>{for(let t of e)t.isIntersecting&&r(l,t.target.id,!0)},{rootMargin:`-96px 0px -70% 0px`,threshold:0});for(let n of e)t.observe(n);return()=>t.disconnect()});var h=o(),x=e(h),S=e=>{var t=k(),n=b(t);d(n,21,()=>c.toc,e=>e.id,(e,t)=>{var n=O(),r=b(n);let i;var o=b(r,!0);u(r),u(n),a(()=>{p(r,`href`,`#${g(t).id??``}`),i=m(r,1,`svelte-qd3mtf`,null,i,{current:g(t).id===g(l)}),f(o,g(t).title)}),v(e,n)}),u(n),u(t),a(()=>p(t,`aria-label`,c.label)),v(e,t)};y(x,e=>{c.toc.length>0&&e(S)}),v(t,h),_()}var j=t(`<span aria-hidden="true">·</span> `,1),M=t(`<figure class="diagram svelte-15z2j7q"><!> <figcaption class="svelte-15z2j7q"> </figcaption></figure>`),N=t(`<!> <section class="band"><div class="container"><a class="back mono svelte-15z2j7q"> </a> <p class="entry-meta mono muted svelte-15z2j7q"> <!></p> <h1 class="entry-title svelte-15z2j7q"> </h1> <div class="doc svelte-15z2j7q"><!> <div class="doc-main svelte-15z2j7q"><div class="prose svelte-15z2j7q"></div> <!></div></div></div></section>`,1);function P(t,n){i(n,!0);let r=l(()=>`/${n.data.locale}`),s=l(()=>n.data.entry),m=l(()=>S(x(n.data.chrome,`log.reading_time`,``),g(s).readingMinutes)),E=l(()=>C({locale:n.data.locale,path:`/log/${g(s).slug}`,title:g(s).title,description:g(s).description,type:`article`,jsonLd:w(g(s),n.data.locale)}));var O=N(),k=e(O);T(k,{get seo(){return g(E)}});var P=c(k,2),F=b(P),I=b(F),L=b(I);u(I);var R=c(I,2),z=b(R,!0),B=c(z),V=t=>{var n=j(),r=c(e(n),1,!0);a(()=>f(r,g(m))),v(t,n)};y(B,e=>{g(m)&&e(V)}),u(R);var H=c(R,2),U=b(H,!0);u(H);var W=c(H,2),G=b(W);{let e=l(()=>x(n.data.ui,`log.contents`,`On this page`));A(G,{get toc(){return g(s).toc},get label(){return g(e)}})}var K=c(G,2),q=b(K);h(q,()=>g(s).html,!0),u(q);var J=c(q,2);d(J,17,()=>g(s).figures,e=>e.src,(t,n)=>{let r=l(()=>D(g(n).src));var i=o(),s=e(i),d=e=>{var t=M(),i=b(t);h(i,()=>g(r));var o=c(i,2),s=b(o,!0);u(o),u(t),a(()=>f(s,g(n).caption)),v(e,t)};y(s,e=>{g(r)&&e(d)}),v(t,i)}),u(K),u(W),u(F),u(P),a(e=>{p(I,`href`,`${g(r)??``}/log`),f(L,`← ${e??``}`),f(z,g(s).date),f(U,g(s).title)},[()=>x(n.data.ui,`log.back`)]),v(t,O),_()}export{P as component};
