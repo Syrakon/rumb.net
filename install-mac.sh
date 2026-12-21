@@ -21,8 +21,8 @@
 
 url=https://syrakon-api.svitrio.com/api/p/rumb/releases
 version=0.7.0
-sha256=4f8084a300f25af6eb900fb2c5f235604304dcd29df26610bcaa2c1fdcd0449d
-size=221780866
+sha256=5becd35f2ea5fa15e896bb5e2056364220f7bb808bf34e3f6709bfee5be665b8
+size=134980581
 
 fail() { echo "rumb: $*" >&2; exit 1; }
 say() { echo "rumb: $*"; }
