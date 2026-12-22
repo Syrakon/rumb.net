@@ -20,9 +20,9 @@
 # runs nothing.
 
 url=https://syrakon-api.svitrio.com/api/p/rumb/releases
-version=0.7.0
-sha256=5becd35f2ea5fa15e896bb5e2056364220f7bb808bf34e3f6709bfee5be665b8
-size=134980581
+version=0.7.1
+sha256=f469c9179c65d3aa24cb2fa22314cc241e57e2384292afa009c3a3f8971b1564
+size=127000252
 
 fail() { echo "rumb: $*" >&2; exit 1; }
 say() { echo "rumb: $*"; }
