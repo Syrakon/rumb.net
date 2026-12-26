@@ -14,18 +14,6 @@
 		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en" />
 	</url>
 	<url>
-		<loc>https://rumb.net/en/log</loc>
-		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/log" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/log" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/log" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/log" />
-	</url>
-	<url>
-		<loc>https://rumb.net/es/log</loc>
-		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/log" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/log" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/log" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/log" />
-	</url>
-	<url>
-		<loc>https://rumb.net/ca/log</loc>
-		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/log" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/log" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/log" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/log" />
-	</url>
-	<url>
 		<loc>https://rumb.net/en/screenshots</loc>
 		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/screenshots" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/screenshots" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/screenshots" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/screenshots" />
 	</url>
@@ -36,6 +24,42 @@
 	<url>
 		<loc>https://rumb.net/ca/screenshots</loc>
 		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/screenshots" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/screenshots" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/screenshots" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/screenshots" />
+	</url>
+	<url>
+		<loc>https://rumb.net/en/install</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/install" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/install" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/install" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/install" />
+	</url>
+	<url>
+		<loc>https://rumb.net/es/install</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/install" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/install" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/install" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/install" />
+	</url>
+	<url>
+		<loc>https://rumb.net/ca/install</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/install" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/install" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/install" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/install" />
+	</url>
+	<url>
+		<loc>https://rumb.net/en/project</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/project" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/project" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/project" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/project" />
+	</url>
+	<url>
+		<loc>https://rumb.net/es/project</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/project" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/project" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/project" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/project" />
+	</url>
+	<url>
+		<loc>https://rumb.net/ca/project</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/project" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/project" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/project" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/project" />
+	</url>
+	<url>
+		<loc>https://rumb.net/en/log</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/log" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/log" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/log" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/log" />
+	</url>
+	<url>
+		<loc>https://rumb.net/es/log</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/log" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/log" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/log" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/log" />
+	</url>
+	<url>
+		<loc>https://rumb.net/ca/log</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rumb.net/en/log" /><xhtml:link rel="alternate" hreflang="es" href="https://rumb.net/es/log" /><xhtml:link rel="alternate" hreflang="ca" href="https://rumb.net/ca/log" /><xhtml:link rel="alternate" hreflang="x-default" href="https://rumb.net/en/log" />
 	</url>
 	<url>
 		<loc>https://rumb.net/en/log/help-from-inside-rumb</loc><lastmod>2026-12-16</lastmod>

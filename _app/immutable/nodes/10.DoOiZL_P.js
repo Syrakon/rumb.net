@@ -1,4 +1,4 @@
-import{B as e,C as t,F as n,H as r,J as i,P as a,S as o,U as s,V as c,W as l,Z as u,_ as d,b as f,c as p,f as m,g as h,k as g,q as _,x as v,y,z as b}from"../chunks/C5HXyGWV.js";import"../chunks/xihTtKlq.js";import{r as x,t as S}from"../chunks/CQ50A1Uu.js";import{n as C,r as w,t as T}from"../chunks/CxDWL1UL.js";var E={"stage-1-readback":`<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" role="img"
+import{B as e,C as t,F as n,H as r,J as i,P as a,S as o,U as s,V as c,W as l,Z as u,_ as d,b as f,c as p,f as m,g as h,k as g,q as _,x as v,y,z as b}from"../chunks/C5HXyGWV.js";import"../chunks/xihTtKlq.js";import{r as x,t as S}from"../chunks/CQ50A1Uu.js";import{n as C,r as w,t as T}from"../chunks/s0vD2SFE.js";var E={"stage-1-readback":`<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" role="img"
 	aria-label="Stage 1: every frame Servo paints is copied down into system memory, swapped from BGRA to RGBA, and uploaded back to the GPU before GPUI can draw it.">
 	<defs>
 		<marker id="s1-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7"
